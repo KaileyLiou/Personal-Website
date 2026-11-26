@@ -81,7 +81,7 @@ export const projects: Project[] = [
   {
     title: "FeMaidens Rebuilt Code",
     description: "Robot code for the FeMaidens robotics team's 2026 season.",
-    link: "https://github.com/femaidens/2026-Rebuilt",
+    link: "https://www.youtube.com/watch?v=x-ZoPGIIqRM",
     githubLink: "https://github.com/femaidens/2026-Rebuilt",
     image: "/projects/femaidens.png",
     tag: "engineering",
@@ -115,7 +115,7 @@ export const projects: Project[] = [
   {
     title: "Applied Engineering, AI & Future Technologies",
     description: "Python notebooks, Arduino circuits, and Thunkable apps from MIT Beaver Works Summer Institute.",
-    link: "https://github.com/KaileyLiou/Applied-Engineering-AI-Future-Technologies",
+    link: "https://colab.research.google.com/drive/1wdGAHnXevTNAkifNpj2Bsn2T_-v2mQBL?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/Applied-Engineering-AI-Future-Technologies",
     image: "/projects/appliedengineering.png",
     tag: "engineering",
@@ -131,7 +131,7 @@ export const projects: Project[] = [
   {
     title: "3D Keyring",
     description: "A 3D-printable keyring designed in Figma and modeled in Onshape.",
-    link: "https://github.com/KaileyLiou/3D-Keyring",
+    link: "https://cad.onshape.com/documents/472382e267ff4c29d4165c4f/w/2b471d2cb93f915faf0f7a13/e/f886bd402f96a1fe0097c27a?renderMode=0&uiState=6af31c925afeb0bc0cdd6797",
     githubLink: "https://github.com/KaileyLiou/3D-Keyring",
     image: "/projects/keyring.png",
     tag: "engineering",
@@ -147,7 +147,7 @@ export const projects: Project[] = [
   {
     title: "Christmas PCB",
     description: "A Christmas ornament circuit board designed in EasyEDA with an original Orpheus elf drawing.",
-    link: "https://github.com/KaileyLiou/Christmas-PCB",
+    link: "https://pro.easyeda.com/editor#id=bfbc186e036346ce845efd763b5e2165",
     githubLink: "https://github.com/KaileyLiou/Christmas-PCB",
     image: "/projects/christmaspcb.png",
     tag: "engineering",
@@ -209,7 +209,7 @@ export const projects: Project[] = [
   {
     title: "Journal App",
     description: "A SwiftUI journaling app that uses SwiftData to create, save, and view entries.",
-    link: "https://github.com/KaileyLiou/JournalApp",
+    link: "https://drive.google.com/file/d/1xbF1JCbaiIlU4XJ9ksN89Kd5X3IZreeS/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/JournalApp",
     image: "/projects/journal.png",
     tag: "apps",
@@ -257,7 +257,7 @@ export const projects: Project[] = [
   {
     title: "Reliable Routes",
     description: "A Swift app, built in a group, that helps people find safer routes around the city.",
-    link: "https://github.com/KaileyLiou/GitHubCollaboration",
+    link: "https://drive.google.com/file/d/1nPikpMQVawVsl1ezGzb7g7An1rlFjCp6/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/GitHubCollaboration",
     image: "/projects/routes.png",
     tag: "apps",
@@ -281,7 +281,7 @@ export const projects: Project[] = [
   {
     title: "To-Do List App",
     description: "A SwiftUI to-do app with SwiftData, task highlighting, and swipe-to-delete.",
-    link: "https://github.com/KaileyLiou/ToDoList",
+    link: "https://drive.google.com/file/d/1wELdTR9G_U9GzG7ODsOXidIeZvAdgvsr/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/ToDoList",
     image: "/projects/todo.png",
     tag: "apps",
@@ -289,7 +289,7 @@ export const projects: Project[] = [
   {
     title: "Birthdays App",
     description: "A SwiftUI app that saves friends' birthdays, with add, edit, and delete.",
-    link: "https://github.com/KaileyLiou/Birthdays",
+    link: "https://drive.google.com/file/d/1d3tWeF6F_5YySjI8ya1Ivh4Qqsy9kaEn/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/Birthdays",
     image: "/projects/bday.png",
     tag: "apps",
@@ -297,7 +297,7 @@ export const projects: Project[] = [
   {
     title: "Navigation App",
     description: "A SwiftUI app with a navigation stack linking About, Contact, and Help screens.",
-    link: "https://github.com/KaileyLiou/Navigation",
+    link: "https://drive.google.com/file/d/1gFUYDVuhmgTS75-pNfumnWOaBPFSKMs2/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/Navigation",
     image: "/projects/nav.png",
     tag: "apps",
@@ -305,7 +305,7 @@ export const projects: Project[] = [
   {
     title: "STEMStars App",
     description: "A SwiftUI profile card on a purple background featuring Joy Buolamwini.",
-    link: "https://github.com/KaileyLiou/STEMStars",
+    link: "https://drive.google.com/file/d/1NTUbJQmdUhPX0sPzn004UkgENEE8qnDj/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/STEMStars",
     image: "/projects/stars.png",
     tag: "apps",
@@ -313,7 +313,7 @@ export const projects: Project[] = [
   {
     title: "Monkey App",
     description: "A SwiftUI view with an orange title above a resizable photo of monkeys.",
-    link: "https://github.com/KaileyLiou/MyFirstApp",
+    link: "https://drive.google.com/file/d/1fZ7hgtmjdNSHrlNXMS9f3Kv11c9CrsJE/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/MyFirstApp",
     image: "/projects/monkeys.png",
     tag: "apps",
@@ -321,7 +321,7 @@ export const projects: Project[] = [
   {
     title: "Ice Cream App",
     description: "A SwiftUI view with a title above an 8-scoop ice cream cone.",
-    link: "https://github.com/KaileyLiou/GitPractice",
+    link: "https://drive.google.com/file/d/1rkyUS7XbwQNKUWQ6oBB9Vax_A4z0Z1Ak/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/GitPractice",
     image: "/projects/icecream.png",
     tag: "apps",
@@ -329,7 +329,7 @@ export const projects: Project[] = [
   {
     title: "Interactive UI App",
     description: "A SwiftUI app that asks for your name and the date, then shows a welcome message.",
-    link: "https://github.com/KaileyLiou/InteractiveUI",
+    link: "https://drive.google.com/file/d/1GFvWolvcucor-oYknns2-sewzWwioYC3/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/InteractiveUI",
     image: "/projects/interactive.png",
     tag: "apps",
@@ -337,7 +337,7 @@ export const projects: Project[] = [
   {
     title: "About Me App",
     description: "My first Swift app: a profile with fun facts, hobbies, and photos.",
-    link: "https://github.com/KaileyLiou/AboutMe",
+    link: "https://drive.google.com/file/d/1OMpwExqMLQK-t3NMEs9bKgNfDbrHdCGG/view?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/AboutMe",
     image: "/projects/aboutme.png",
     tag: "apps",
@@ -345,7 +345,7 @@ export const projects: Project[] = [
   {
     title: "AI Summer Institute",
     description: "Analysis of 300,000+ Citibank-related complaint tweets to find key customer issues.",
-    link: "https://github.com/KaileyLiou/AI-Summer-Institute",
+    link: "https://colab.research.google.com/drive/1_B6YVug07MvETSrLV9I1TLPzFu8Ue3bu?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/AI-Summer-Institute",
     image: "/projects/confusion.png",
     tag: "data",
@@ -353,7 +353,7 @@ export const projects: Project[] = [
   {
     title: "iFrame",
     description: "The Hack Club logo on a gradient generated with mathematical patterns.",
-    link: "https://github.com/KaileyLiou/iFrame",
+    link: "https://colab.research.google.com/drive/1ONCHCu2FUXhdEimSCav4joPXtMuQmZQK?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/iFrame",
     image: "/projects/iframe.png",
     tag: "other",
@@ -405,7 +405,7 @@ export const projects: Project[] = [
   {
     title: "AP CSA Picture Lab",
     description: "Image filters written for the AP Computer Science A Picture Lab.",
-    link: "https://github.com/KaileyLiou/Picture-Lab",
+    link: "https://drive.google.com/drive/folders/1gPTvMj_2g8CQKYOL2WYrlySTfKz63st8?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/Picture-Lab",
     image: "/projects/filter.png",
     tag: "other",
@@ -413,7 +413,7 @@ export const projects: Project[] = [
   {
     title: "Medlytics",
     description: "Python dataset analysis with visualizations and predictive models from MIT BWSI.",
-    link: "https://github.com/KaileyLiou/Medlytics-Fall",
+    link: "https://colab.research.google.com/drive/1Dr-HLqD-GvsjgPATiqFXINJ0S1-eButS?usp=sharing",
     githubLink: "https://github.com/KaileyLiou/Medlytics-Fall",
     image: "/projects/medlytics.png",
     tag: "data",
@@ -435,7 +435,7 @@ export const projects: Project[] = [
     tag: "engineering",
   },
   {
-    title: "Scratch Game",
+    title: "Chick 'n Bread Jump",
     description: "A Scratch game where you press space to make a duck jump over bread.",
     link: "https://scratch.mit.edu/projects/928071804/",
     githubLink: "https://scratch.mit.edu/projects/928071804/",
