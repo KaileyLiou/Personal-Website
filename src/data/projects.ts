@@ -11,6 +11,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Othello Game",
+    description: "A Pygame Othello game with an alpha-beta Minimax AI.",
+    link: "https://kaileyliou.github.io/Othello/",
+    githubLink: "https://github.com/KaileyLiou/Othello",
+    image: "/projects/othello.png",
+    tag: "games",
+  },
+  {
     title: "Lost in the Candy Corn Maze",
     description: "A Halloween maze game where a pumpkin collects candy and escapes before the ghosts and scarecrow catch it.",
     link: "https://candy-corn-maze-phi.vercel.app/",
