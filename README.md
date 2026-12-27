@@ -2,7 +2,7 @@
 
 My portfolio website, built with Astro and TypeScript: https://kaileyliou.com
 
-I included a project carousel with buttons to play/pause and to speed it up. There is a second page will all my projects displayed over the past 7 years, and you can filter them by their tag. This website will be updated as I add more projects in the future.
+I included mini polaroid photos of some of the hackathons I organized and a project carousel with buttons to play/pause and to speed it up. There is a second page with all my projects displayed over the past 7 years, and you can filter them by their tag. This website will be updated as I add more projects in the future.
 
 My v1 personal website, built with HTML/CSS/JS, can be viewed here: https://kaileyliou.com/v1/
 
