@@ -42,17 +42,27 @@ const tilts = [-4, 3, -2];
 
   <section class="events" id="events">
     <div class="container">
-      <h2>Hack Club Hackathons</h2>
-      <div class="events-grid">
-        {events.map((e) => (
-          <article class="event">
-            <img src={e.image} alt={e.title} />
-            <h3>{e.title}</h3>
-            <p>{e.blurb}</p>
-            <div class="event-links">
-              {e.links.map((l) => <a href={l.href}>{l.label}</a>)}
-            </div>
-          </article>
+      <h2>Hack Club hackathons I've organized</h2>
+      <p class="hint">Drag the photos around, or click one to see more.</p>
+      <div class="board">
+        {events.map((e, i) => (
+          <>
+            <button class="polaroid" data-dialog={`event-${i}`} style={`--tilt: ${tilts[i % tilts.length]}deg`}>
+              <img src={e.photos[0]} alt="" />
+              <span class="caption">{e.title}</span>
+            </button>
+            <dialog id={`event-${i}`} class="event-dialog">
+              <h3>{e.title}</h3>
+              <div class="photo-strip">
+                {e.photos.map((p) => <img src={p} alt={e.title} />)}
+              </div>
+              <p>{e.blurb}</p>
+              <div class="event-links">
+                {e.links.map((l) => <a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
+              </div>
+              <form method="dialog"><button class="btn-outline">Close</button></form>
+            </dialog>
+          </>
         ))}
       </div>
     </div>
@@ -172,6 +182,7 @@ const tilts = [-4, 3, -2];
     .about-inner p {
       font-size: clamp(1.1rem, 2.5vw, 1.4rem);
       line-height: 1.6;
+      text-wrap: pretty;
     }
 
     .carousel {
@@ -229,31 +240,88 @@ const tilts = [-4, 3, -2];
     }
 
     .events {
-      padding-block: var(--space-xl); 
-    
-    }
-    .events-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: var(--space-md);
-      margin-top: var(--space-md);
+      padding-block: var(--space-xl) var(--space-md);
     }
 
-    .event img { 
+    .board {
+      display: flex; 
+      flex-wrap: wrap; 
+      justify-content: center; 
+      gap: var(--space-lg); 
+      padding-block: var(--space-lg) 0; 
+    }
+
+    .polaroid {
+      position: relative;
+      width: 240px;
+      padding: 12px 12px 6px;
+      background: #fff;
+      border: none;
+      box-shadow: 0 6px 18px rgba(22, 40, 58, 0.2);
+      transform: rotate(var(--tilt));
+      transition: transform 0.2s ease;
+      cursor: grab;
+      touch-action: pan-y;
+      font: inherit;
+      color: var(--color-ink);
+    }
+
+    .polaroid:hover { 
+      transform: rotate(0deg) scale(1.04); 
+    }
+
+    .polaroid.dragging { 
+      cursor: grabbing; 
+      transition: none; 
+      z-index: 5; 
+    }
+
+    .polaroid img { 
       width: 100%; 
-      aspect-ratio: 4 / 3; 
+      aspect-ratio: 1; 
       object-fit: cover; 
-      border-radius: var(--radius); 
+      pointer-events: none; 
     }
 
-    .event h3 { 
-      margin-top: var(--space-sm); 
+    .caption { 
+      display: block; 
+      margin-top: 10px; 
+      padding-bottom: 12px; 
+      font-family: var(--font-display); 
+      font-size: 1.15rem; 
+    }
+
+    .event-dialog { 
+      margin: auto; 
+      width: min(640px, 92vw); 
+      padding: var(--space-md); 
+      border: none; 
+      border-radius: var(--radius); 
+      background: var(--color-cream); 
+      color: var(--color-ink); 
+    }
+
+    .event-dialog::backdrop { 
+      background: rgba(22, 40, 58, 0.55); 
+    }
+
+    .photo-strip { 
+      display: flex; 
+      gap: var(--space-sm); 
+      overflow-x: auto; 
+      margin-block: var(--space-sm); 
+    }
+
+    .photo-strip img { 
+      height: 220px; 
+      width: auto; 
+      border-radius: 12px; 
     }
 
     .event-links { 
       display: flex; 
       gap: var(--space-sm); 
-      margin-top: var(--space-sm); 
+      margin-block: var(--space-sm); 
     }
   </style>
 
@@ -445,6 +513,34 @@ const tilts = [-4, 3, -2];
 	  else {
       console.error('Carousel: one or more elements not found', { track, prevBtn, nextBtn, pauseBtn }); // debugging
     }
+
+    document.querySelectorAll<HTMLButtonElement>('.polaroid').forEach((card) => {
+      let baseX = 0, baseY = 0, downX = 0, downY = 0, moved = false;
+
+      card.addEventListener('pointerdown', (e) => {
+        downX = e.clientX; downY = e.clientY; moved = false;
+        card.setPointerCapture(e.pointerId);
+        card.classList.add('dragging');
+      });
+
+      card.addEventListener('pointermove', (e) => {
+        if (!card.hasPointerCapture(e.pointerId)) return;
+        const dx = e.clientX - downX, dy = e.clientY - downY;
+        if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+        card.style.translate = `${baseX + dx}px ${baseY + dy}px`;
+      });
+
+      card.addEventListener('pointerup', (e) => {
+        baseX += e.clientX - downX; baseY += e.clientY - downY;
+        card.releasePointerCapture(e.pointerId);
+        card.classList.remove('dragging');
+      });
+
+      card.addEventListener('click', () => {
+        if (moved) { moved = false; return; } // it was a drag, not a click
+        (document.getElementById(card.dataset.dialog!) as HTMLDialogElement).showModal();
+      });
+    });
   </script>
 
 </Layout>
