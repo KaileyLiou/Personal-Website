@@ -8,7 +8,7 @@ My v1 personal website, built with HTML/CSS/JS, can be viewed here: https://kail
 
 I decided to create a new website since my old one was pretty simple and was outdated. There were some issues with images not loading, responsiveness only working on certain devices, and cards overlapping. I kept most of the elements and just changed it to be more clean.
 
-<img width="1674" height="868" alt="Screenshot 2026-10-29 at 2 22 21 AM" src="https://github.com/user-attachments/assets/80251954-21e4-4280-98ef-8ebb8a6f249f" />
-<img width="1636" height="757" alt="Screenshot 2026-10-29 at 8 26 29 AM" src="https://github.com/user-attachments/assets/f9490651-ae7a-4638-8d35-fc85b3029f60" />
-<img width="1694" height="750" alt="Screenshot 2026-10-29 at 8 26 16 AM" src="https://github.com/user-attachments/assets/a8b01a2f-42e8-4733-a7ad-0d713777ac00" />
+<img width="1705" height="887" alt="Screenshot 2026-12-27 at 4 18 32 PM" src="https://github.com/user-attachments/assets/d79ac788-e3a8-40c7-9155-a087ffa91848" />
+<img width="1691" height="789" alt="Screenshot 2026-12-27 at 4 19 44 PM" src="https://github.com/user-attachments/assets/5bc20ec3-f595-472f-9360-ecfeb157a0a1" />
+<img width="1701" height="882" alt="Screenshot 2026-12-27 at 4 20 23 PM" src="https://github.com/user-attachments/assets/c27aef5b-c4bc-4ab1-8f29-0a14b617f5dc" />
 <img width="1694" height="889" alt="509329809-bed7e29d-939d-4381-afa1-2f4916054913" src="https://github.com/user-attachments/assets/6e4f45c4-d454-4a64-bb00-9c6c069947c6" />
