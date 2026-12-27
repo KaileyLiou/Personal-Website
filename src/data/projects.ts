@@ -11,7 +11,23 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "Othello Game",
+    title: "Paper Website",
+    description: "A website showing the exponential growth when you keep folding a piece of paper in half.",
+    link: "https://kaileyliou.github.io/Paper/",
+    githubLink: "https://github.com/KaileyLiou/Paper",
+    image: "/projects/paper.png",
+    tag: "web",
+  },
+  {
+    title: "Chess",
+    description: "A Pygame Chess game with a Minimax AI using alpha-beta pruning.",
+    link: "https://kaileyliou.github.io/Chess/",
+    githubLink: "https://github.com/KaileyLiou/Chess",
+    image: "/projects/chess.png",
+    tag: "games",
+  },
+  {
+    title: "Othello",
     description: "A Pygame Othello game with an alpha-beta Minimax AI.",
     link: "https://kaileyliou.github.io/Othello/",
     githubLink: "https://github.com/KaileyLiou/Othello",
