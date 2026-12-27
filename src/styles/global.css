@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&display=swap');
 
 :root {
   --color-cream: #FBF6EC;
@@ -6,12 +8,11 @@
   --color-blue-dark: #1D6E8F;
   --color-yellow: #F5B841;
   --color-ink: #16283A;
-  --color-surface: #CFE8F2;
+  --color-surface: #a9c6d1;
   --radius: 22px;
 
-  --font-display: 'Fraunces', serif;
-  --font-body: 'Manrope', sans-serif;
-
+  --font-display: 'Bricolage Grotesque', serif;
+  --font-body: 'Figtree', sans-serif;
   --space-sm: 0.75rem;
   --space-md: 1.5rem;
   --space-lg: 3rem;
@@ -28,6 +29,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 110%;
 }
 
 body {

@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Nav from '../components/Nav.astro';
 import { projects } from '../data/projects';
+import { events } from '../data/events';
 
 const featured = projects
   .filter((p) => p.featured)
@@ -12,6 +13,8 @@ const carouselItems = [
   ...featured.map((p) => ({ ...p, isDuplicate: false })),
   ...featured.map((p) => ({ ...p, isDuplicate: true })),
 ];
+
+const tilts = [-4, 3, -2];
 ---
 
 <Layout title="Kailey Liou">
@@ -34,6 +37,24 @@ const carouselItems = [
       <p>
         I am a high school senior in New York City with a strong interest in computer science and STEM, especially cybersecurity and AI/ML. In my free time, I enjoy coding, organizing hackathons, tutoring, running, and graphic designing.
       </p>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="container">
+      <h2>Hack Club Hackathons</h2>
+      <div class="events-grid">
+        {events.map((e) => (
+          <article class="event">
+            <img src={e.image} alt={e.title} />
+            <h3>{e.title}</h3>
+            <p>{e.blurb}</p>
+            <div class="event-links">
+              {e.links.map((l) => <a href={l.href}>{l.label}</a>)}
+            </div>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -205,6 +226,34 @@ const carouselItems = [
     .carousel-btn:hover {
       background: var(--color-blue);
       color: var(--color-cream);
+    }
+
+    .events {
+      padding-block: var(--space-xl); 
+    
+    }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    .event img { 
+      width: 100%; 
+      aspect-ratio: 4 / 3; 
+      object-fit: cover; 
+      border-radius: var(--radius); 
+    }
+
+    .event h3 { 
+      margin-top: var(--space-sm); 
+    }
+
+    .event-links { 
+      display: flex; 
+      gap: var(--space-sm); 
+      margin-top: var(--space-sm); 
     }
   </style>
 
